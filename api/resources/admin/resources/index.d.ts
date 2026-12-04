@@ -9,6 +9,8 @@ export * as leaderboards from "./leaderboards";
 export * from "./leaderboards/client/requests";
 export * as metrics from "./metrics";
 export * from "./metrics/client/requests";
+export * as plans from "./plans";
+export * from "./plans/client/requests";
 export * as points from "./points";
 export * as rewards from "./rewards";
 export * from "./rewards/client/requests";

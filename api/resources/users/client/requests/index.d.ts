@@ -1,5 +1,8 @@
 export type { CreateGoalRequest } from "./CreateGoalRequest";
+export type { CreatePurchaseRequest } from "./CreatePurchaseRequest";
+export type { SetSubscriptionRequest } from "./SetSubscriptionRequest";
 export type { UpdateGoalRequest } from "./UpdateGoalRequest";
+export type { UpdatePurchaseRequest } from "./UpdatePurchaseRequest";
 export type { UpdateUserPreferencesRequest } from "./UpdateUserPreferencesRequest";
 export type { UsersAchievementsRequest } from "./UsersAchievementsRequest";
 export type { UsersGoalsRequest } from "./UsersGoalsRequest";
@@ -7,6 +10,8 @@ export type { UsersLeaderboardRequest } from "./UsersLeaderboardRequest";
 export type { UsersMetricEventSummaryRequest } from "./UsersMetricEventSummaryRequest";
 export type { UsersPointsEventSummaryRequest } from "./UsersPointsEventSummaryRequest";
 export type { UsersPointsRequest } from "./UsersPointsRequest";
+export type { UsersPurchasesRequest } from "./UsersPurchasesRequest";
 export type { UsersRewardsRequest } from "./UsersRewardsRequest";
 export type { UsersStreakRequest } from "./UsersStreakRequest";
+export type { UsersSubscriptionsRequest } from "./UsersSubscriptionsRequest";
 export type { UsersWrappedRequest } from "./UsersWrappedRequest";

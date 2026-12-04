@@ -9,11 +9,12 @@ const Client_3 = require("../resources/attributes/client/Client");
 const Client_4 = require("../resources/environments/client/Client");
 const Client_5 = require("../resources/leaderboards/client/Client");
 const Client_6 = require("../resources/metrics/client/Client");
-const Client_7 = require("../resources/points/client/Client");
-const Client_8 = require("../resources/rewards/client/Client");
-const Client_9 = require("../resources/settings/client/Client");
-const Client_10 = require("../resources/streaks/client/Client");
-const Client_11 = require("../resources/tenants/client/Client");
+const Client_7 = require("../resources/plans/client/Client");
+const Client_8 = require("../resources/points/client/Client");
+const Client_9 = require("../resources/rewards/client/Client");
+const Client_10 = require("../resources/settings/client/Client");
+const Client_11 = require("../resources/streaks/client/Client");
+const Client_12 = require("../resources/tenants/client/Client");
 class AdminClient {
     constructor(options) {
         this._options = (0, BaseClient_1.normalizeClientOptionsWithAuth)(options);
@@ -28,11 +29,15 @@ class AdminClient {
     }
     get rewards() {
         var _a;
-        return ((_a = this._rewards) !== null && _a !== void 0 ? _a : (this._rewards = new Client_8.RewardsClient(this._options)));
+        return ((_a = this._rewards) !== null && _a !== void 0 ? _a : (this._rewards = new Client_9.RewardsClient(this._options)));
     }
     get metrics() {
         var _a;
         return ((_a = this._metrics) !== null && _a !== void 0 ? _a : (this._metrics = new Client_6.MetricsClient(this._options)));
+    }
+    get plans() {
+        var _a;
+        return ((_a = this._plans) !== null && _a !== void 0 ? _a : (this._plans = new Client_7.PlansClient(this._options)));
     }
     get leaderboards() {
         var _a;
@@ -40,11 +45,11 @@ class AdminClient {
     }
     get streaks() {
         var _a;
-        return ((_a = this._streaks) !== null && _a !== void 0 ? _a : (this._streaks = new Client_10.StreaksClient(this._options)));
+        return ((_a = this._streaks) !== null && _a !== void 0 ? _a : (this._streaks = new Client_11.StreaksClient(this._options)));
     }
     get settings() {
         var _a;
-        return ((_a = this._settings) !== null && _a !== void 0 ? _a : (this._settings = new Client_9.SettingsClient(this._options)));
+        return ((_a = this._settings) !== null && _a !== void 0 ? _a : (this._settings = new Client_10.SettingsClient(this._options)));
     }
     get applicationApiKeys() {
         var _a;
@@ -56,11 +61,11 @@ class AdminClient {
     }
     get tenants() {
         var _a;
-        return ((_a = this._tenants) !== null && _a !== void 0 ? _a : (this._tenants = new Client_11.TenantsClient(this._options)));
+        return ((_a = this._tenants) !== null && _a !== void 0 ? _a : (this._tenants = new Client_12.TenantsClient(this._options)));
     }
     get points() {
         var _a;
-        return ((_a = this._points) !== null && _a !== void 0 ? _a : (this._points = new Client_7.PointsClient(this._options)));
+        return ((_a = this._points) !== null && _a !== void 0 ? _a : (this._points = new Client_8.PointsClient(this._options)));
     }
 }
 exports.AdminClient = AdminClient;
