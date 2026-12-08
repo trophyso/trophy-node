@@ -209,6 +209,7 @@ __exportStar(require("./MetricEventStreakResponse"), exports);
 __exportStar(require("./MetricResponse"), exports);
 __exportStar(require("./NotificationChannel"), exports);
 __exportStar(require("./NotificationPreferences"), exports);
+__exportStar(require("./ObjectiveCompletionResponse"), exports);
 __exportStar(require("./PatchPointsBoostsRequest"), exports);
 __exportStar(require("./PatchPointsBoostsRequestItem"), exports);
 __exportStar(require("./PatchPointsBoostsRequestItemRounding"), exports);

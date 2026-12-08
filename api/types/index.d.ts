@@ -193,6 +193,7 @@ export * from "./MetricEventStreakResponse";
 export * from "./MetricResponse";
 export * from "./NotificationChannel";
 export * from "./NotificationPreferences";
+export * from "./ObjectiveCompletionResponse";
 export * from "./PatchPointsBoostsRequest";
 export * from "./PatchPointsBoostsRequestItem";
 export * from "./PatchPointsBoostsRequestItemRounding";

@@ -1,3 +1,4 @@
+export type { CompleteObjectiveRequest } from "./CompleteObjectiveRequest";
 export type { CreateGoalRequest } from "./CreateGoalRequest";
 export type { CreatePurchaseRequest } from "./CreatePurchaseRequest";
 export type { SetSubscriptionRequest } from "./SetSubscriptionRequest";

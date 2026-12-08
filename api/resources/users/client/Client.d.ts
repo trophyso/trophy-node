@@ -578,6 +578,28 @@ export declare class UsersClient {
     updatePurchase(id: string, key: string, request?: TrophyApi.UpdatePurchaseRequest, requestOptions?: UsersClient.RequestOptions): core.HttpResponsePromise<TrophyApi.PurchaseResponse>;
     private __updatePurchase;
     /**
+     * Mark an activation objective completed for a user, such as when they connect a device. It's met once: marking it again keeps the time it was first completed.
+     *
+     * @param {string} id - The user's ID in your database.
+     * @param {string} key - The activation objective's key.
+     * @param {TrophyApi.CompleteObjectiveRequest} request
+     * @param {UsersClient.RequestOptions} requestOptions - Request-specific configuration.
+     *
+     * @throws {@link TrophyApi.UnauthorizedError}
+     * @throws {@link TrophyApi.NotFoundError}
+     * @throws {@link TrophyApi.UnprocessableEntityError}
+     *
+     * @example
+     *     await client.users.completeObjective("user-123", "connect-watch")
+     *
+     * @example
+     *     await client.users.completeObjective("user-123", "connect-watch", {
+     *         completedAt: "2026-12-01T09:30:00Z"
+     *     })
+     */
+    completeObjective(id: string, key: string, request?: TrophyApi.CompleteObjectiveRequest, requestOptions?: UsersClient.RequestOptions): core.HttpResponsePromise<TrophyApi.ObjectiveCompletionResponse>;
+    private __completeObjective;
+    /**
      * Get a user's streak data.
      *
      * @param {string} id - ID of the user.
