@@ -14,7 +14,8 @@ import type * as TrophyApi from "../../../../../../index";
  *             controlRatio: 10,
  *             userActivationWindow: 14
  *         },
- *         aggregationPeriod: "weekly"
+ *         aggregationPeriod: "weekly",
+ *         currency: "USD"
  *     }
  *
  * @example
@@ -24,4 +25,5 @@ export interface UpdateAdminSettingsRequest {
     branding?: TrophyApi.UpdateAdminSettingsBranding;
     experimentation?: TrophyApi.UpdateAdminSettingsExperimentation;
     aggregationPeriod?: TrophyApi.AdminAggregationPeriod;
+    currency?: TrophyApi.AdminCurrency;
 }

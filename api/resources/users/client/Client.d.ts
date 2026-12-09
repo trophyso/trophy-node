@@ -412,6 +412,28 @@ export declare class UsersClient {
     updateGoal(id: string, key: string, request?: TrophyApi.UpdateGoalRequest, requestOptions?: UsersClient.RequestOptions): core.HttpResponsePromise<TrophyApi.GoalResponse>;
     private __updateGoal;
     /**
+     * Mark an API activation objective as completed for a user.
+     *
+     * @param {string} id - The user's ID in your database.
+     * @param {string} key - The activation objective's key.
+     * @param {TrophyApi.CompleteObjectiveRequest} request
+     * @param {UsersClient.RequestOptions} requestOptions - Request-specific configuration.
+     *
+     * @throws {@link TrophyApi.UnauthorizedError}
+     * @throws {@link TrophyApi.NotFoundError}
+     * @throws {@link TrophyApi.UnprocessableEntityError}
+     *
+     * @example
+     *     await client.users.completeObjective("user-123", "finish-onboarding")
+     *
+     * @example
+     *     await client.users.completeObjective("user-123", "finish-onboarding", {
+     *         completedAt: "2026-12-01T09:30:00Z"
+     *     })
+     */
+    completeObjective(id: string, key: string, request?: TrophyApi.CompleteObjectiveRequest, requestOptions?: UsersClient.RequestOptions): core.HttpResponsePromise<TrophyApi.ObjectiveCompletionResponse>;
+    private __completeObjective;
+    /**
      * Get a user's streak data.
      *
      * @param {string} id - ID of the user.

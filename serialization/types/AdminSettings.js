@@ -37,10 +37,12 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.AdminSettings = void 0;
 const core = __importStar(require("../../core"));
 const AdminAggregationPeriod_1 = require("./AdminAggregationPeriod");
+const AdminCurrency_1 = require("./AdminCurrency");
 const AdminSettingsBranding_1 = require("./AdminSettingsBranding");
 const AdminSettingsExperimentation_1 = require("./AdminSettingsExperimentation");
 exports.AdminSettings = core.serialization.object({
     branding: AdminSettingsBranding_1.AdminSettingsBranding,
     experimentation: AdminSettingsExperimentation_1.AdminSettingsExperimentation,
     aggregationPeriod: AdminAggregationPeriod_1.AdminAggregationPeriod,
+    currency: AdminCurrency_1.AdminCurrency,
 });

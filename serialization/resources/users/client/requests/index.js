@@ -1,6 +1,8 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.UpdateUserPreferencesRequest = exports.UpdateGoalRequest = exports.CreateGoalRequest = void 0;
+exports.UpdateUserPreferencesRequest = exports.UpdateGoalRequest = exports.CreateGoalRequest = exports.CompleteObjectiveRequest = void 0;
+var CompleteObjectiveRequest_1 = require("./CompleteObjectiveRequest");
+Object.defineProperty(exports, "CompleteObjectiveRequest", { enumerable: true, get: function () { return CompleteObjectiveRequest_1.CompleteObjectiveRequest; } });
 var CreateGoalRequest_1 = require("./CreateGoalRequest");
 Object.defineProperty(exports, "CreateGoalRequest", { enumerable: true, get: function () { return CreateGoalRequest_1.CreateGoalRequest; } });
 var UpdateGoalRequest_1 = require("./UpdateGoalRequest");
