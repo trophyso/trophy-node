@@ -11,6 +11,6 @@ export declare namespace AdminPlan {
         price?: number | null;
         interval?: AdminPlanInterval.Raw | null;
         intervalCount?: number | null;
-        worth?: number | null;
+        worth: number;
     }
 }

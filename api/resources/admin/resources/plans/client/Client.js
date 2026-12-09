@@ -57,7 +57,7 @@ class PlansClient {
         this._options = (0, BaseClient_1.normalizeClientOptionsWithAuth)(options);
     }
     /**
-     * List plans that aren't archived, oldest first.
+     * List plans.
      *
      * @param {TrophyApi.admin.PlansListRequest} request
      * @param {PlansClient.RequestOptions} requestOptions - Request-specific configuration.
@@ -131,7 +131,7 @@ class PlansClient {
         });
     }
     /**
-     * Create plans. A key that a plan that isn't archived has is an issue.
+     * Create plans.
      *
      * @param {TrophyApi.CreatePlansRequest} request
      * @param {PlansClient.RequestOptions} requestOptions - Request-specific configuration.
@@ -144,7 +144,8 @@ class PlansClient {
      *             key: "pro",
      *             name: "Pro",
      *             price: 10,
-     *             interval: "month"
+     *             interval: "month",
+     *             worth: 120
      *         }, {
      *             key: "quarterly",
      *             name: "Quarterly",
@@ -208,7 +209,7 @@ class PlansClient {
         });
     }
     /**
-     * Delete plans by ID. A deleted plan is archived: its key can be used by a new plan, and subscriptions to it have no plan.
+     * Delete plans by ID. Subscriptions to a deleted plan stay, with `plan` set to `null`.
      *
      * @param {TrophyApi.admin.PlansDeleteRequest} request
      * @param {PlansClient.RequestOptions} requestOptions - Request-specific configuration.
@@ -280,7 +281,7 @@ class PlansClient {
         });
     }
     /**
-     * Update plans by ID. Fields left out stay as they are. `null` clears `price` or `worth`, or `interval` with its `intervalCount`. Setting an interval sets `intervalCount` to 1 unless it's given. `key` can't be changed.
+     * Update plans by ID. Fields you leave out don't change.
      *
      * @param {TrophyApi.UpdatePlansRequest} request
      * @param {PlansClient.RequestOptions} requestOptions - Request-specific configuration.
@@ -295,7 +296,8 @@ class PlansClient {
      *             price: 100,
      *             interval: "year"
      *         }, {
-     *             id: "550e8400-e29b-41d4-a716-446655440001"
+     *             id: "550e8400-e29b-41d4-a716-446655440001",
+     *             worth: 150
      *         }])
      *
      * @example

@@ -1,4 +1,4 @@
-/** A three-letter ISO 4217 currency code. Plans' prices and worths are in it. */
+/** Your business's primary currency, as an ISO 4217 code. Plan prices and worths are in this currency. */
 export declare const AdminCurrency: {
     readonly Usd: "USD";
     readonly Cad: "CAD";

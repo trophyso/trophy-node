@@ -19,5 +19,7 @@ export * from "./settings/client/requests";
 export * as streaks from "./streaks";
 export * from "./streaks/client/requests";
 export * from "./streaks/types";
+export * as subscriptions from "./subscriptions";
+export * from "./subscriptions/client/requests";
 export * as tenants from "./tenants";
 export * from "./tenants/client/requests";

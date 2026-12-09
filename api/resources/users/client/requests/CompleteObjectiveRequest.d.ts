@@ -8,6 +8,6 @@
  *     }
  */
 export interface CompleteObjectiveRequest {
-    /** When the user completed it, as an ISO 8601 date and time, for completions that happened before you report them. Not in the future. Without an offset, it's in the user's timezone. Now when left out. */
+    /** When the user completed the objective, in ISO 8601. */
     completedAt?: string;
 }

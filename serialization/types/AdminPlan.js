@@ -44,5 +44,5 @@ exports.AdminPlan = core.serialization.object({
     price: core.serialization.number().optional(),
     interval: AdminPlanInterval_1.AdminPlanInterval.optional(),
     intervalCount: core.serialization.number().optional(),
-    worth: core.serialization.number().optional(),
+    worth: core.serialization.number(),
 });

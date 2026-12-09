@@ -11,6 +11,7 @@ import { PointsClient } from "../resources/points/client/Client";
 import { RewardsClient } from "../resources/rewards/client/Client";
 import { SettingsClient } from "../resources/settings/client/Client";
 import { StreaksClient } from "../resources/streaks/client/Client";
+import { SubscriptionsClient } from "../resources/subscriptions/client/Client";
 import { TenantsClient } from "../resources/tenants/client/Client";
 export declare namespace AdminClient {
     type Options = BaseClientOptions;
@@ -22,6 +23,7 @@ export declare class AdminClient {
     protected _rewards: RewardsClient | undefined;
     protected _metrics: MetricsClient | undefined;
     protected _plans: PlansClient | undefined;
+    protected _subscriptions: SubscriptionsClient | undefined;
     protected _leaderboards: LeaderboardsClient | undefined;
     protected _streaks: StreaksClient | undefined;
     protected _settings: SettingsClient | undefined;
@@ -35,6 +37,7 @@ export declare class AdminClient {
     get rewards(): RewardsClient;
     get metrics(): MetricsClient;
     get plans(): PlansClient;
+    get subscriptions(): SubscriptionsClient;
     get leaderboards(): LeaderboardsClient;
     get streaks(): StreaksClient;
     get settings(): SettingsClient;

@@ -4,7 +4,5 @@ export * as goals from "./goals";
 export * as metricEventSummary from "./metricEventSummary";
 export * as pointsBoosts from "./pointsBoosts";
 export * as pointsEventSummary from "./pointsEventSummary";
-export * as purchases from "./purchases";
 export * from "./requests";
 export * as rewards from "./rewards";
-export * as subscriptions from "./subscriptions";

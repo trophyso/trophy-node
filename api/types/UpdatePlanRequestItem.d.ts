@@ -1,18 +1,18 @@
 import type * as TrophyApi from "../index";
 /**
- * A plan update. `id` is required; fields left out stay as they are. `key` cannot be changed through this endpoint.
+ * Changes to a plan. Fields you leave out don't change.
  */
 export interface UpdatePlanRequestItem {
-    /** The UUID of the plan to update. */
+    /** The plan's ID. */
     id: string;
-    /** The updated plan name. */
+    /** The new name. */
     name?: string;
-    /** The updated price, or `null` to clear it. */
+    /** The new price, or `null` to clear the price. */
     price?: number;
-    /** The updated interval, which sets `intervalCount` to 1 unless it's given, or `null` to make the plan lifetime and clear `intervalCount`. */
+    /** The new interval, which resets `intervalCount` to 1 unless you send one. `null` makes the plan lifetime. */
     interval?: TrophyApi.AdminPlanInterval;
-    /** The updated interval count. Needs an interval; `null` only with `interval` set to `null`. */
+    /** The new interval count. Needs an interval. */
     intervalCount?: number;
-    /** The updated worth, or `null` to clear it. */
+    /** The new worth (LTV). */
     worth?: number;
 }

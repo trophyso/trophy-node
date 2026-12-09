@@ -36,7 +36,7 @@ var __exportStar = (this && this.__exportStar) || function(m, exports) {
     for (var p in m) if (p !== "default" && !Object.prototype.hasOwnProperty.call(exports, p)) __createBinding(exports, m, p);
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.tenants = exports.streaks = exports.settings = exports.rewards = exports.points = exports.plans = exports.metrics = exports.leaderboards = exports.environments = exports.attributes = exports.applicationApiKeys = exports.achievements = void 0;
+exports.tenants = exports.subscriptions = exports.streaks = exports.settings = exports.rewards = exports.points = exports.plans = exports.metrics = exports.leaderboards = exports.environments = exports.attributes = exports.applicationApiKeys = exports.achievements = void 0;
 exports.achievements = __importStar(require("./achievements"));
 __exportStar(require("./achievements/client/requests"), exports);
 exports.applicationApiKeys = __importStar(require("./applicationApiKeys"));
@@ -58,5 +58,7 @@ __exportStar(require("./settings/client/requests"), exports);
 exports.streaks = __importStar(require("./streaks"));
 __exportStar(require("./streaks/client/requests"), exports);
 __exportStar(require("./streaks/types"), exports);
+exports.subscriptions = __importStar(require("./subscriptions"));
+__exportStar(require("./subscriptions/client/requests"), exports);
 exports.tenants = __importStar(require("./tenants"));
 __exportStar(require("./tenants/client/requests"), exports);

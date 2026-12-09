@@ -14,7 +14,8 @@ const Client_8 = require("../resources/points/client/Client");
 const Client_9 = require("../resources/rewards/client/Client");
 const Client_10 = require("../resources/settings/client/Client");
 const Client_11 = require("../resources/streaks/client/Client");
-const Client_12 = require("../resources/tenants/client/Client");
+const Client_12 = require("../resources/subscriptions/client/Client");
+const Client_13 = require("../resources/tenants/client/Client");
 class AdminClient {
     constructor(options) {
         this._options = (0, BaseClient_1.normalizeClientOptionsWithAuth)(options);
@@ -39,6 +40,10 @@ class AdminClient {
         var _a;
         return ((_a = this._plans) !== null && _a !== void 0 ? _a : (this._plans = new Client_7.PlansClient(this._options)));
     }
+    get subscriptions() {
+        var _a;
+        return ((_a = this._subscriptions) !== null && _a !== void 0 ? _a : (this._subscriptions = new Client_12.SubscriptionsClient(this._options)));
+    }
     get leaderboards() {
         var _a;
         return ((_a = this._leaderboards) !== null && _a !== void 0 ? _a : (this._leaderboards = new Client_5.LeaderboardsClient(this._options)));
@@ -61,7 +66,7 @@ class AdminClient {
     }
     get tenants() {
         var _a;
-        return ((_a = this._tenants) !== null && _a !== void 0 ? _a : (this._tenants = new Client_12.TenantsClient(this._options)));
+        return ((_a = this._tenants) !== null && _a !== void 0 ? _a : (this._tenants = new Client_13.TenantsClient(this._options)));
     }
     get points() {
         var _a;

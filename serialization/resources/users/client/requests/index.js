@@ -1,17 +1,11 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.UpdateUserPreferencesRequest = exports.UpdatePurchaseRequest = exports.UpdateGoalRequest = exports.SetSubscriptionRequest = exports.CreatePurchaseRequest = exports.CreateGoalRequest = exports.CompleteObjectiveRequest = void 0;
+exports.UpdateUserPreferencesRequest = exports.UpdateGoalRequest = exports.CreateGoalRequest = exports.CompleteObjectiveRequest = void 0;
 var CompleteObjectiveRequest_1 = require("./CompleteObjectiveRequest");
 Object.defineProperty(exports, "CompleteObjectiveRequest", { enumerable: true, get: function () { return CompleteObjectiveRequest_1.CompleteObjectiveRequest; } });
 var CreateGoalRequest_1 = require("./CreateGoalRequest");
 Object.defineProperty(exports, "CreateGoalRequest", { enumerable: true, get: function () { return CreateGoalRequest_1.CreateGoalRequest; } });
-var CreatePurchaseRequest_1 = require("./CreatePurchaseRequest");
-Object.defineProperty(exports, "CreatePurchaseRequest", { enumerable: true, get: function () { return CreatePurchaseRequest_1.CreatePurchaseRequest; } });
-var SetSubscriptionRequest_1 = require("./SetSubscriptionRequest");
-Object.defineProperty(exports, "SetSubscriptionRequest", { enumerable: true, get: function () { return SetSubscriptionRequest_1.SetSubscriptionRequest; } });
 var UpdateGoalRequest_1 = require("./UpdateGoalRequest");
 Object.defineProperty(exports, "UpdateGoalRequest", { enumerable: true, get: function () { return UpdateGoalRequest_1.UpdateGoalRequest; } });
-var UpdatePurchaseRequest_1 = require("./UpdatePurchaseRequest");
-Object.defineProperty(exports, "UpdatePurchaseRequest", { enumerable: true, get: function () { return UpdatePurchaseRequest_1.UpdatePurchaseRequest; } });
 var UpdateUserPreferencesRequest_1 = require("./UpdateUserPreferencesRequest");
 Object.defineProperty(exports, "UpdateUserPreferencesRequest", { enumerable: true, get: function () { return UpdateUserPreferencesRequest_1.UpdateUserPreferencesRequest; } });

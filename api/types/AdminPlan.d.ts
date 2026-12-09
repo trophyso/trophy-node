@@ -1,20 +1,20 @@
 import type * as TrophyApi from "../index";
 /**
- * A plan. Prices and worths are in the settings' `currency`.
+ * A plan. Amounts are in your settings' `currency`.
  */
 export interface AdminPlan {
-    /** The UUID of the plan. */
+    /** The plan's ID. */
     id: string;
-    /** The plan key. */
+    /** The plan's key. */
     key: string;
-    /** The plan name. */
+    /** The plan's name. */
     name: string;
-    /** The price per `intervalCount` intervals, or per lifetime purchase without an interval. */
+    /** The price per billing period, or the one-time price of a lifetime plan. */
     price?: number;
-    /** The unit of the billing period; `null` for a lifetime plan. */
+    /** How often the plan renews; `null` for a lifetime plan. */
     interval?: TrophyApi.AdminPlanInterval;
-    /** How many intervals a billing period is; `null` for a lifetime plan. */
+    /** How many intervals make one billing period; `null` for a lifetime plan. */
     intervalCount?: number;
-    /** What a user subscribing to the plan is worth; `null` for a year of its price. */
-    worth?: number;
+    /** What a subscriber to the plan is worth to you, like their lifetime value (LTV). */
+    worth: number;
 }

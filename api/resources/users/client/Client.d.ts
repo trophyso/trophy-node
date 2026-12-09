@@ -412,173 +412,7 @@ export declare class UsersClient {
     updateGoal(id: string, key: string, request?: TrophyApi.UpdateGoalRequest, requestOptions?: UsersClient.RequestOptions): core.HttpResponsePromise<TrophyApi.GoalResponse>;
     private __updateGoal;
     /**
-     * Get a user's subscriptions, those not expired first, each with its plan's key. Page through them with `skip` and `limit`.
-     *
-     * @param {string} id - The user's ID in your database.
-     * @param {TrophyApi.UsersSubscriptionsRequest} request
-     * @param {UsersClient.RequestOptions} requestOptions - Request-specific configuration.
-     *
-     * @throws {@link TrophyApi.UnauthorizedError}
-     * @throws {@link TrophyApi.ForbiddenError}
-     * @throws {@link TrophyApi.NotFoundError}
-     * @throws {@link TrophyApi.UnprocessableEntityError}
-     *
-     * @example
-     *     await client.users.subscriptions("user-123", {
-     *         skip: 1,
-     *         limit: 1
-     *     })
-     */
-    subscriptions(id: string, request?: TrophyApi.UsersSubscriptionsRequest, requestOptions?: UsersClient.RequestOptions): core.HttpResponsePromise<TrophyApi.SubscriptionResponse[]>;
-    private __subscriptions;
-    /**
-     * Create or replace a user's subscription to one of your plans. Every field is set: those left out take their defaults, so send the whole subscription each time, like when your payment provider tells you it changed.
-     *
-     * @param {string} id - The user's ID in your database.
-     * @param {string} key - The subscription's key, unique per user, like your payment provider's subscription ID. 1–100 letters, numbers, hyphens or underscores.
-     * @param {TrophyApi.SetSubscriptionRequest} request
-     * @param {UsersClient.RequestOptions} requestOptions - Request-specific configuration.
-     *
-     * @throws {@link TrophyApi.UnauthorizedError}
-     * @throws {@link TrophyApi.ForbiddenError}
-     * @throws {@link TrophyApi.NotFoundError}
-     * @throws {@link TrophyApi.UnprocessableEntityError}
-     *
-     * @example
-     *     await client.users.setSubscription("user-123", "sub_1QxYz", {
-     *         plan: "pro",
-     *         status: "trialing",
-     *         product: "pro_monthly",
-     *         startedAt: "2026-09-10T09:00:00Z",
-     *         trialEndsAt: "2026-09-17T09:00:00Z",
-     *         periodEndsAt: "2026-09-17T09:00:00Z"
-     *     })
-     *
-     * @example
-     *     await client.users.setSubscription("user-123", "sub_1QxYz", {
-     *         plan: "pro",
-     *         status: "active",
-     *         product: "pro_monthly",
-     *         currency: "USD",
-     *         startedAt: "2026-09-10T09:00:00Z",
-     *         trialEndsAt: "2026-09-17T09:00:00Z",
-     *         periodEndsAt: "2026-12-17T09:00:00Z",
-     *         amount: 9.99
-     *     })
-     *
-     * @example
-     *     await client.users.setSubscription("user-123", "sub_1QxYz", {
-     *         plan: "pro",
-     *         status: "active",
-     *         willRenew: false,
-     *         periodEndsAt: "2026-12-17T09:00:00Z"
-     *     })
-     *
-     * @example
-     *     await client.users.setSubscription("user-123", "sub_1QxYz", {
-     *         plan: "pro",
-     *         status: "active",
-     *         price: 199,
-     *         currency: "USD",
-     *         amount: 199
-     *     })
-     */
-    setSubscription(id: string, key: string, request: TrophyApi.SetSubscriptionRequest, requestOptions?: UsersClient.RequestOptions): core.HttpResponsePromise<TrophyApi.SubscriptionResponse>;
-    private __setSubscription;
-    /**
-     * Delete a user's subscription.
-     *
-     * @param {string} id - The user's ID in your database.
-     * @param {string} key - The subscription's key.
-     * @param {UsersClient.RequestOptions} requestOptions - Request-specific configuration.
-     *
-     * @throws {@link TrophyApi.UnauthorizedError}
-     * @throws {@link TrophyApi.ForbiddenError}
-     * @throws {@link TrophyApi.NotFoundError}
-     * @throws {@link TrophyApi.UnprocessableEntityError}
-     *
-     * @example
-     *     await client.users.deleteSubscription("user-123", "sub_1QxYz")
-     */
-    deleteSubscription(id: string, key: string, requestOptions?: UsersClient.RequestOptions): core.HttpResponsePromise<void>;
-    private __deleteSubscription;
-    /**
-     * Get a user's purchases, latest first. Page through them with `skip` and `limit`.
-     *
-     * @param {string} id - The user's ID in your database.
-     * @param {TrophyApi.UsersPurchasesRequest} request
-     * @param {UsersClient.RequestOptions} requestOptions - Request-specific configuration.
-     *
-     * @throws {@link TrophyApi.UnauthorizedError}
-     * @throws {@link TrophyApi.ForbiddenError}
-     * @throws {@link TrophyApi.NotFoundError}
-     * @throws {@link TrophyApi.UnprocessableEntityError}
-     *
-     * @example
-     *     await client.users.purchases("user-123", {
-     *         skip: 1,
-     *         limit: 1
-     *     })
-     */
-    purchases(id: string, request?: TrophyApi.UsersPurchasesRequest, requestOptions?: UsersClient.RequestOptions): core.HttpResponsePromise<TrophyApi.PurchaseResponse[]>;
-    private __purchases;
-    /**
-     * Record a purchase for a user: a one-time payment, like for credits. Subscriptions, and lifetime purchases of a plan, are set with subscriptions instead.
-     *
-     * @param {string} id - The user's ID in your database.
-     * @param {TrophyApi.CreatePurchaseRequest} request
-     * @param {UsersClient.RequestOptions} requestOptions - Request-specific configuration.
-     *
-     * @throws {@link TrophyApi.UnauthorizedError}
-     * @throws {@link TrophyApi.ForbiddenError}
-     * @throws {@link TrophyApi.NotFoundError}
-     * @throws {@link TrophyApi.ConflictError}
-     * @throws {@link TrophyApi.UnprocessableEntityError}
-     *
-     * @example
-     *     await client.users.createPurchase("user-123", {
-     *         key: "pi_3PqRs",
-     *         product: "credits_500",
-     *         amount: 19.99,
-     *         currency: "USD"
-     *     })
-     *
-     * @example
-     *     await client.users.createPurchase("user-123", {
-     *         key: "pi_2LmNo",
-     *         product: "credits_100",
-     *         amount: 4.99,
-     *         currency: "USD",
-     *         purchasedAt: "2026-10-02T08:05:33Z"
-     *     })
-     */
-    createPurchase(id: string, request: TrophyApi.CreatePurchaseRequest, requestOptions?: UsersClient.RequestOptions): core.HttpResponsePromise<TrophyApi.PurchaseResponse>;
-    private __createPurchase;
-    /**
-     * Mark a user's purchase refunded, or with null not refunded.
-     *
-     * @param {string} id - The user's ID in your database.
-     * @param {string} key - The purchase's key.
-     * @param {TrophyApi.UpdatePurchaseRequest} request
-     * @param {UsersClient.RequestOptions} requestOptions - Request-specific configuration.
-     *
-     * @throws {@link TrophyApi.UnauthorizedError}
-     * @throws {@link TrophyApi.ForbiddenError}
-     * @throws {@link TrophyApi.NotFoundError}
-     * @throws {@link TrophyApi.UnprocessableEntityError}
-     *
-     * @example
-     *     await client.users.updatePurchase("user-123", "pi_2LmNo", {
-     *         refundedAt: "2026-10-04T10:00:00Z"
-     *     })
-     *
-     * @example
-     *     await client.users.updatePurchase("user-123", "pi_2LmNo")
-     */
-    updatePurchase(id: string, key: string, request?: TrophyApi.UpdatePurchaseRequest, requestOptions?: UsersClient.RequestOptions): core.HttpResponsePromise<TrophyApi.PurchaseResponse>;
-    private __updatePurchase;
-    /**
-     * Mark an activation objective completed for a user, such as when they connect a device. It's met once: marking it again keeps the time it was first completed.
+     * Mark an API activation objective as completed for a user.
      *
      * @param {string} id - The user's ID in your database.
      * @param {string} key - The activation objective's key.
@@ -590,10 +424,10 @@ export declare class UsersClient {
      * @throws {@link TrophyApi.UnprocessableEntityError}
      *
      * @example
-     *     await client.users.completeObjective("user-123", "connect-watch")
+     *     await client.users.completeObjective("user-123", "finish-onboarding")
      *
      * @example
-     *     await client.users.completeObjective("user-123", "connect-watch", {
+     *     await client.users.completeObjective("user-123", "finish-onboarding", {
      *         completedAt: "2026-12-01T09:30:00Z"
      *     })
      */
