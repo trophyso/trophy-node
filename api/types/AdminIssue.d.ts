@@ -9,6 +9,8 @@ export interface AdminIssue {
     userId?: string;
     /** The ID of the points boost the issue relates to, when applicable. */
     boostId?: string;
+    /** The ID of the metric the issue relates to, when applicable. */
+    metricId?: string;
     /** The zero-based index of the item the issue relates to, when no resource ID exists yet. */
     index?: number;
     /** The severity level of the issue. */
