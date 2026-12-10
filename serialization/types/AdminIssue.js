@@ -41,6 +41,7 @@ exports.AdminIssue = core.serialization.object({
     id: core.serialization.string().optional(),
     userId: core.serialization.string().optional(),
     boostId: core.serialization.string().optional(),
+    metricId: core.serialization.string().optional(),
     index: core.serialization.number().optional(),
     severity: AdminIssueSeverity_1.AdminIssueSeverity,
     message: core.serialization.string(),

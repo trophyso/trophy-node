@@ -38,6 +38,8 @@ var __exportStar = (this && this.__exportStar) || function(m, exports) {
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.streaks = exports.settings = exports.metrics = void 0;
 exports.metrics = __importStar(require("./metrics"));
+__exportStar(require("./metrics/client/requests"), exports);
+__exportStar(require("./metrics/types"), exports);
 exports.settings = __importStar(require("./settings"));
 __exportStar(require("./settings/client/requests"), exports);
 exports.streaks = __importStar(require("./streaks"));

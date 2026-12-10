@@ -135,4 +135,34 @@ export declare class MetricsClient {
      */
     batchEvents(request: TrophyApi.BatchMetricEvent[], requestOptions?: MetricsClient.RequestOptions): core.HttpResponsePromise<TrophyApi.BatchEventsResponse>;
     private __batchEvents;
+    /**
+     * Set historical metric totals for users from before tracking started in Trophy.
+     *
+     * @param {TrophyApi.admin.SetMetricBaselinesRequest} request
+     * @param {MetricsClient.RequestOptions} requestOptions - Request-specific configuration.
+     *
+     * @throws {@link TrophyApi.UnauthorizedError}
+     * @throws {@link TrophyApi.UnprocessableEntityError}
+     *
+     * @example
+     *     await client.admin.metrics.setBaselines({
+     *         baselines: [{
+     *                 user: {
+     *                     id: "user-123",
+     *                     email: "user@example.com",
+     *                     tz: "Europe/London"
+     *                 },
+     *                 metricId: "d01dcbcb-d51e-4c12-b054-dc811dcdc623",
+     *                 value: 48000
+     *             }, {
+     *                 user: {
+     *                     id: "user-456"
+     *                 },
+     *                 metricId: "d01dcbcb-d51e-4c12-b054-dc811dcdc623",
+     *                 value: 1200
+     *             }]
+     *     })
+     */
+    setBaselines(request: TrophyApi.admin.SetMetricBaselinesRequest, requestOptions?: MetricsClient.RequestOptions): core.HttpResponsePromise<TrophyApi.SetMetricBaselinesResponse>;
+    private __setBaselines;
 }

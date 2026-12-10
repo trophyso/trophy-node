@@ -8,6 +8,7 @@ export declare namespace AdminIssue {
         id?: string | null;
         userId?: string | null;
         boostId?: string | null;
+        metricId?: string | null;
         index?: number | null;
         severity: AdminIssueSeverity.Raw;
         message: string;

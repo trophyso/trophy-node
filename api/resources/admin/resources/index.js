@@ -48,6 +48,7 @@ exports.leaderboards = __importStar(require("./leaderboards"));
 __exportStar(require("./leaderboards/client/requests"), exports);
 exports.metrics = __importStar(require("./metrics"));
 __exportStar(require("./metrics/client/requests"), exports);
+__exportStar(require("./metrics/types"), exports);
 exports.plans = __importStar(require("./plans"));
 __exportStar(require("./plans/client/requests"), exports);
 exports.points = __importStar(require("./points"));
