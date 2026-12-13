@@ -191,6 +191,7 @@ export * from "./ListSubscriptionsResponse";
 export * from "./ListTenantsResponse";
 export * from "./MessagingPreferences";
 export * from "./MetricBaseline";
+export * from "./MetricBaselineEventAttribute";
 export * from "./MetricEventLeaderboardResponse";
 export * from "./MetricEventLeaderboardResponseBreakdownAttributeValuesItem";
 export * from "./MetricEventPointsResponse";

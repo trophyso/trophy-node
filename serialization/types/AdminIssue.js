@@ -37,11 +37,13 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.AdminIssue = void 0;
 const core = __importStar(require("../../core"));
 const AdminIssueSeverity_1 = require("./AdminIssueSeverity");
+const MetricBaselineEventAttribute_1 = require("./MetricBaselineEventAttribute");
 exports.AdminIssue = core.serialization.object({
     id: core.serialization.string().optional(),
     userId: core.serialization.string().optional(),
     boostId: core.serialization.string().optional(),
     metricId: core.serialization.string().optional(),
+    eventAttribute: MetricBaselineEventAttribute_1.MetricBaselineEventAttribute.optional(),
     index: core.serialization.number().optional(),
     severity: AdminIssueSeverity_1.AdminIssueSeverity,
     message: core.serialization.string(),

@@ -37,8 +37,10 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.SetMetricBaselinesRequestBaselinesItem = void 0;
 const core = __importStar(require("../../../../../../core"));
 const AdminUpsertedUser_1 = require("../../../../../types/AdminUpsertedUser");
+const MetricBaselineEventAttribute_1 = require("../../../../../types/MetricBaselineEventAttribute");
 exports.SetMetricBaselinesRequestBaselinesItem = core.serialization.object({
     user: AdminUpsertedUser_1.AdminUpsertedUser,
     metricId: core.serialization.string(),
+    eventAttribute: MetricBaselineEventAttribute_1.MetricBaselineEventAttribute.optional(),
     value: core.serialization.number(),
 });
