@@ -15,4 +15,6 @@ export interface UpdatePlanRequestItem {
     intervalCount?: number;
     /** The new worth (LTV). */
     worth?: number;
+    /** Replaces the plan's attached entitlements with these entitlement IDs. Leave out to keep existing attachments; pass `[]` to clear them. */
+    entitlementIds?: string[];
 }

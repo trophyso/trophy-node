@@ -17,4 +17,6 @@ export interface AdminPlan {
     intervalCount?: number;
     /** What a subscriber to the plan is worth to you, like their lifetime value (LTV). */
     worth: number;
+    /** Entitlement IDs attached to this plan. */
+    entitlementIds: string[];
 }

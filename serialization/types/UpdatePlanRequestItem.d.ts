@@ -11,5 +11,6 @@ export declare namespace UpdatePlanRequestItem {
         interval?: AdminPlanInterval.Raw | null;
         intervalCount?: number | null;
         worth?: number | null;
+        entitlementIds?: string[] | null;
     }
 }

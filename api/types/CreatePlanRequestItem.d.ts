@@ -15,4 +15,6 @@ export interface CreatePlanRequestItem {
     intervalCount?: number;
     /** What a subscriber to the plan is worth to you, like their lifetime value (LTV). */
     worth: number;
+    /** Optional list of entitlement IDs to attach to this plan. */
+    entitlementIds?: string[];
 }
