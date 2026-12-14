@@ -36,9 +36,11 @@ var __importStar = (this && this.__importStar) || (function () {
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.MetricBaseline = void 0;
 const core = __importStar(require("../../core"));
+const MetricBaselineEventAttribute_1 = require("./MetricBaselineEventAttribute");
 exports.MetricBaseline = core.serialization.object({
     userId: core.serialization.string(),
     metricId: core.serialization.string(),
+    eventAttribute: MetricBaselineEventAttribute_1.MetricBaselineEventAttribute.optional(),
     value: core.serialization.number(),
     total: core.serialization.number(),
     completedAchievementIds: core.serialization.list(core.serialization.string()),

@@ -207,6 +207,7 @@ __exportStar(require("./ListSubscriptionsResponse"), exports);
 __exportStar(require("./ListTenantsResponse"), exports);
 __exportStar(require("./MessagingPreferences"), exports);
 __exportStar(require("./MetricBaseline"), exports);
+__exportStar(require("./MetricBaselineEventAttribute"), exports);
 __exportStar(require("./MetricEventLeaderboardResponse"), exports);
 __exportStar(require("./MetricEventLeaderboardResponseBreakdownAttributeValuesItem"), exports);
 __exportStar(require("./MetricEventPointsResponse"), exports);
