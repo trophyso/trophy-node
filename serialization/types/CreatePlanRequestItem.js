@@ -44,4 +44,5 @@ exports.CreatePlanRequestItem = core.serialization.object({
     interval: AdminPlanInterval_1.AdminPlanInterval.optional(),
     intervalCount: core.serialization.number().optional(),
     worth: core.serialization.number(),
+    entitlementIds: core.serialization.list(core.serialization.string()).optional(),
 });
