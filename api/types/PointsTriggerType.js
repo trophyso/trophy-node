@@ -10,4 +10,5 @@ exports.PointsTriggerType = {
     Time: "time",
     UserCreation: "user_creation",
     Reward: "reward",
+    Adjustment: "adjustment",
 };

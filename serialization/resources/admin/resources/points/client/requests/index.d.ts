@@ -1,0 +1,1 @@
+export { SetPointsTotalsRequest } from "./SetPointsTotalsRequest";

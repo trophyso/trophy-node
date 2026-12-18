@@ -15,6 +15,8 @@ export * from "./metrics/types";
 export * as plans from "./plans";
 export * from "./plans/client/requests";
 export * as points from "./points";
+export * from "./points/client/requests";
+export * from "./points/types";
 export * as rewards from "./rewards";
 export * from "./rewards/client/requests";
 export * as settings from "./settings";

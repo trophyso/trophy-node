@@ -26,13 +26,13 @@ export declare class AdminClient {
     protected _entitlements: EntitlementsClient | undefined;
     protected _plans: PlansClient | undefined;
     protected _subscriptions: SubscriptionsClient | undefined;
+    protected _points: PointsClient | undefined;
     protected _leaderboards: LeaderboardsClient | undefined;
     protected _streaks: StreaksClient | undefined;
     protected _settings: SettingsClient | undefined;
     protected _applicationApiKeys: ApplicationApiKeysClient | undefined;
     protected _environments: EnvironmentsClient | undefined;
     protected _tenants: TenantsClient | undefined;
-    protected _points: PointsClient | undefined;
     constructor(options: AdminClient.Options);
     get attributes(): AttributesClient;
     get achievements(): AchievementsClient;
@@ -41,11 +41,11 @@ export declare class AdminClient {
     get entitlements(): EntitlementsClient;
     get plans(): PlansClient;
     get subscriptions(): SubscriptionsClient;
+    get points(): PointsClient;
     get leaderboards(): LeaderboardsClient;
     get streaks(): StreaksClient;
     get settings(): SettingsClient;
     get applicationApiKeys(): ApplicationApiKeysClient;
     get environments(): EnvironmentsClient;
     get tenants(): TenantsClient;
-    get points(): PointsClient;
 }

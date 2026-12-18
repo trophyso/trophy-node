@@ -49,6 +49,10 @@ class AdminClient {
         var _a;
         return ((_a = this._subscriptions) !== null && _a !== void 0 ? _a : (this._subscriptions = new Client_13.SubscriptionsClient(this._options)));
     }
+    get points() {
+        var _a;
+        return ((_a = this._points) !== null && _a !== void 0 ? _a : (this._points = new Client_9.PointsClient(this._options)));
+    }
     get leaderboards() {
         var _a;
         return ((_a = this._leaderboards) !== null && _a !== void 0 ? _a : (this._leaderboards = new Client_6.LeaderboardsClient(this._options)));
@@ -72,10 +76,6 @@ class AdminClient {
     get tenants() {
         var _a;
         return ((_a = this._tenants) !== null && _a !== void 0 ? _a : (this._tenants = new Client_14.TenantsClient(this._options)));
-    }
-    get points() {
-        var _a;
-        return ((_a = this._points) !== null && _a !== void 0 ? _a : (this._points = new Client_9.PointsClient(this._options)));
     }
 }
 exports.AdminClient = AdminClient;
