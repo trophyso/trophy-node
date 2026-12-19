@@ -11,6 +11,7 @@ export declare namespace AdminIssue {
         boostId?: string | null;
         metricId?: string | null;
         eventAttribute?: MetricBaselineEventAttribute.Raw | null;
+        systemId?: string | null;
         index?: number | null;
         severity: AdminIssueSeverity.Raw;
         message: string;

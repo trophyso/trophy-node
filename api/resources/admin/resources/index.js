@@ -54,6 +54,8 @@ __exportStar(require("./metrics/types"), exports);
 exports.plans = __importStar(require("./plans"));
 __exportStar(require("./plans/client/requests"), exports);
 exports.points = __importStar(require("./points"));
+__exportStar(require("./points/client/requests"), exports);
+__exportStar(require("./points/types"), exports);
 exports.rewards = __importStar(require("./rewards"));
 __exportStar(require("./rewards/client/requests"), exports);
 exports.settings = __importStar(require("./settings"));

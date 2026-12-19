@@ -6,5 +6,6 @@ export declare const PointsTriggerType: {
     readonly Time: "time";
     readonly UserCreation: "user_creation";
     readonly Reward: "reward";
+    readonly Adjustment: "adjustment";
 };
 export type PointsTriggerType = (typeof PointsTriggerType)[keyof typeof PointsTriggerType];

@@ -13,6 +13,8 @@ export interface AdminIssue {
     metricId?: string;
     /** The event attribute value of the metric baseline the issue relates to, when applicable. */
     eventAttribute?: TrophyApi.MetricBaselineEventAttribute;
+    /** The ID of the points system the issue relates to, when applicable. */
+    systemId?: string;
     /** The zero-based index of the item the issue relates to, when no resource ID exists yet. */
     index?: number;
     /** The severity level of the issue. */
