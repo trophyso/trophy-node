@@ -62,6 +62,7 @@ export * from "./AdminStreakFrequency";
 export * from "./AdminStreakPause";
 export * from "./AdminStreakPauseStatus";
 export * from "./AdminSubscription";
+export * from "./AdminSubscriptionSource";
 export * from "./AdminSubscriptionStatus";
 export * from "./AdminTenant";
 export * from "./AdminTenantStatus";

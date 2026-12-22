@@ -37,11 +37,13 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.AdminSubscription = void 0;
 const core = __importStar(require("../../core"));
 const AdminPlanInterval_1 = require("./AdminPlanInterval");
+const AdminSubscriptionSource_1 = require("./AdminSubscriptionSource");
 const AdminSubscriptionStatus_1 = require("./AdminSubscriptionStatus");
 exports.AdminSubscription = core.serialization.object({
     id: core.serialization.string(),
     userId: core.serialization.string(),
     key: core.serialization.string(),
+    source: AdminSubscriptionSource_1.AdminSubscriptionSource,
     plan: core.serialization.string().optional(),
     product: core.serialization.string().optional(),
     status: AdminSubscriptionStatus_1.AdminSubscriptionStatus,

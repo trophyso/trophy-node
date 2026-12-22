@@ -78,6 +78,7 @@ __exportStar(require("./AdminStreakFrequency"), exports);
 __exportStar(require("./AdminStreakPause"), exports);
 __exportStar(require("./AdminStreakPauseStatus"), exports);
 __exportStar(require("./AdminSubscription"), exports);
+__exportStar(require("./AdminSubscriptionSource"), exports);
 __exportStar(require("./AdminSubscriptionStatus"), exports);
 __exportStar(require("./AdminTenant"), exports);
 __exportStar(require("./AdminTenantStatus"), exports);
