@@ -9,7 +9,7 @@ export interface UpdatePlanRequestItem {
     name?: string;
     /** The new price, or `null` to clear the price. */
     price?: number;
-    /** The new interval, which resets `intervalCount` to 1 unless you send one. `null` makes the plan lifetime. */
+    /** The new interval, which resets `intervalCount` to 1 unless you send one. `null` makes the usual price one-time. */
     interval?: TrophyApi.AdminPlanInterval;
     /** The new interval count. Needs an interval. */
     intervalCount?: number;

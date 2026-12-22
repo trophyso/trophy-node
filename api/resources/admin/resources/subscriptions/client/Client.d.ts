@@ -87,7 +87,7 @@ export declare class SubscriptionsClient {
     set(request: TrophyApi.SetSubscriptionsRequest, requestOptions?: SubscriptionsClient.RequestOptions): core.HttpResponsePromise<TrophyApi.SetSubscriptionsResponse>;
     private __set;
     /**
-     * Delete subscriptions by ID.
+     * Delete subscriptions by ID. Subscriptions from Stripe or RevenueCat are read-only, so each of their IDs is returned as an issue.
      *
      * @param {TrophyApi.admin.SubscriptionsDeleteRequest} request
      * @param {SubscriptionsClient.RequestOptions} requestOptions - Request-specific configuration.
