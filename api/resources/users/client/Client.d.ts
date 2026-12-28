@@ -2,6 +2,7 @@ import type { BaseClientOptions, BaseRequestOptions } from "../../../../BaseClie
 import { type NormalizedClientOptionsWithAuth } from "../../../../BaseClient";
 import * as core from "../../../../core";
 import * as TrophyApi from "../../../index";
+import { PersonalBestsClient } from "../resources/personalBests/client/Client";
 export declare namespace UsersClient {
     type Options = BaseClientOptions;
     interface RequestOptions extends BaseRequestOptions {
@@ -9,7 +10,9 @@ export declare namespace UsersClient {
 }
 export declare class UsersClient {
     protected readonly _options: NormalizedClientOptionsWithAuth<UsersClient.Options>;
+    protected _personalBests: PersonalBestsClient | undefined;
     constructor(options: UsersClient.Options);
+    get personalBests(): PersonalBestsClient;
     /**
      * Create a new user.
      *
@@ -453,22 +456,6 @@ export declare class UsersClient {
      */
     streak(id: string, request?: TrophyApi.UsersStreakRequest, requestOptions?: UsersClient.RequestOptions): core.HttpResponsePromise<TrophyApi.StreakResponse>;
     private __streak;
-    /**
-     * Get a user's longest streak.
-     *
-     * @param {string} id - ID of the user.
-     * @param {UsersClient.RequestOptions} requestOptions - Request-specific configuration.
-     *
-     * @throws {@link TrophyApi.UnauthorizedError}
-     * @throws {@link TrophyApi.ForbiddenError}
-     * @throws {@link TrophyApi.NotFoundError}
-     * @throws {@link TrophyApi.UnprocessableEntityError}
-     *
-     * @example
-     *     await client.users.personalBestsStreak("userId")
-     */
-    personalBestsStreak(id: string, requestOptions?: UsersClient.RequestOptions): core.HttpResponsePromise<TrophyApi.PersonalBestStreakResponse>;
-    private __personalBestsStreak;
     /**
      * Get a user's points for a specific points system.
      *
