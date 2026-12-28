@@ -5,6 +5,7 @@ import { ApplicationApiKeysClient } from "../resources/applicationApiKeys/client
 import { AttributesClient } from "../resources/attributes/client/Client";
 import { EntitlementsClient } from "../resources/entitlements/client/Client";
 import { EnvironmentsClient } from "../resources/environments/client/Client";
+import { FeaturesClient } from "../resources/features/client/Client";
 import { LeaderboardsClient } from "../resources/leaderboards/client/Client";
 import { MetricsClient } from "../resources/metrics/client/Client";
 import { PlansClient } from "../resources/plans/client/Client";
@@ -24,6 +25,7 @@ export declare class AdminClient {
     protected _rewards: RewardsClient | undefined;
     protected _metrics: MetricsClient | undefined;
     protected _entitlements: EntitlementsClient | undefined;
+    protected _features: FeaturesClient | undefined;
     protected _plans: PlansClient | undefined;
     protected _subscriptions: SubscriptionsClient | undefined;
     protected _points: PointsClient | undefined;
@@ -39,6 +41,7 @@ export declare class AdminClient {
     get rewards(): RewardsClient;
     get metrics(): MetricsClient;
     get entitlements(): EntitlementsClient;
+    get features(): FeaturesClient;
     get plans(): PlansClient;
     get subscriptions(): SubscriptionsClient;
     get points(): PointsClient;
