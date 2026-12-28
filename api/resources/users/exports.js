@@ -19,3 +19,4 @@ exports.UsersClient = void 0;
 var Client_1 = require("./client/Client");
 Object.defineProperty(exports, "UsersClient", { enumerable: true, get: function () { return Client_1.UsersClient; } });
 __exportStar(require("./client/index"), exports);
+__exportStar(require("./resources/index"), exports);
