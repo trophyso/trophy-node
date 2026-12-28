@@ -454,6 +454,22 @@ export declare class UsersClient {
     streak(id: string, request?: TrophyApi.UsersStreakRequest, requestOptions?: UsersClient.RequestOptions): core.HttpResponsePromise<TrophyApi.StreakResponse>;
     private __streak;
     /**
+     * Get a user's longest streak.
+     *
+     * @param {string} id - ID of the user.
+     * @param {UsersClient.RequestOptions} requestOptions - Request-specific configuration.
+     *
+     * @throws {@link TrophyApi.UnauthorizedError}
+     * @throws {@link TrophyApi.ForbiddenError}
+     * @throws {@link TrophyApi.NotFoundError}
+     * @throws {@link TrophyApi.UnprocessableEntityError}
+     *
+     * @example
+     *     await client.users.personalBestsStreak("userId")
+     */
+    personalBestsStreak(id: string, requestOptions?: UsersClient.RequestOptions): core.HttpResponsePromise<TrophyApi.PersonalBestStreakResponse>;
+    private __personalBestsStreak;
+    /**
      * Get a user's points for a specific points system.
      *
      * @param {string} id - ID of the user.

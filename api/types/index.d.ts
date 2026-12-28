@@ -224,6 +224,7 @@ export * from "./PatchPointsTriggersRequestItemTimeUnit";
 export * from "./PatchPointsTriggersRequestItemType";
 export * from "./PatchPointsTriggersRequestItemUserAttributesItem";
 export * from "./PatchPointsTriggersResponse";
+export * from "./PersonalBestStreakResponse";
 export * from "./PointsAward";
 export * from "./PointsBoost";
 export * from "./PointsBoostRounding";

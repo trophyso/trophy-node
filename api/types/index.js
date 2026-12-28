@@ -240,6 +240,7 @@ __exportStar(require("./PatchPointsTriggersRequestItemTimeUnit"), exports);
 __exportStar(require("./PatchPointsTriggersRequestItemType"), exports);
 __exportStar(require("./PatchPointsTriggersRequestItemUserAttributesItem"), exports);
 __exportStar(require("./PatchPointsTriggersResponse"), exports);
+__exportStar(require("./PersonalBestStreakResponse"), exports);
 __exportStar(require("./PointsAward"), exports);
 __exportStar(require("./PointsBoost"), exports);
 __exportStar(require("./PointsBoostRounding"), exports);
