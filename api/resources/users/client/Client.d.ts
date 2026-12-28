@@ -207,7 +207,8 @@ export declare class UsersClient {
      *     await client.users.metricEventSummary("userId", "words-written", {
      *         aggregation: "daily",
      *         startDate: "2024-01-01",
-     *         endDate: "2024-01-31"
+     *         endDate: "2024-01-31",
+     *         eventAttributes: "source:mobile"
      *     })
      */
     metricEventSummary(id: string, key: string, request: TrophyApi.UsersMetricEventSummaryRequest, requestOptions?: UsersClient.RequestOptions): core.HttpResponsePromise<TrophyApi.UsersMetricEventSummaryResponseItem[]>;
