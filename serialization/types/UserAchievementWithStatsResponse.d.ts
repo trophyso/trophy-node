@@ -6,5 +6,6 @@ export declare const UserAchievementWithStatsResponse: core.serialization.Object
 export declare namespace UserAchievementWithStatsResponse {
     interface Raw extends AchievementWithStatsResponse.Raw {
         achievedAt?: string | null;
+        currentMetricValue?: number | null;
     }
 }

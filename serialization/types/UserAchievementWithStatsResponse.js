@@ -40,5 +40,6 @@ const AchievementWithStatsResponse_1 = require("./AchievementWithStatsResponse")
 exports.UserAchievementWithStatsResponse = core.serialization
     .object({
     achievedAt: core.serialization.date().optional(),
+    currentMetricValue: core.serialization.number().optional(),
 })
     .extend(AchievementWithStatsResponse_1.AchievementWithStatsResponse);
