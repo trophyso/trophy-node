@@ -11,7 +11,7 @@ export declare class SettingsClient {
     protected readonly _options: NormalizedClientOptionsWithAuth<SettingsClient.Options>;
     constructor(options: SettingsClient.Options);
     /**
-     * Get branding, experimentation, aggregation and currency settings.
+     * Get experimentation, aggregation and currency settings.
      *
      * @param {SettingsClient.RequestOptions} requestOptions - Request-specific configuration.
      *
@@ -24,7 +24,7 @@ export declare class SettingsClient {
     get(requestOptions?: SettingsClient.RequestOptions): core.HttpResponsePromise<TrophyApi.AdminSettings>;
     private __get;
     /**
-     * Update branding, experimentation, aggregation and currency settings.
+     * Update experimentation, aggregation and currency settings.
      *
      * @param {TrophyApi.admin.UpdateAdminSettingsRequest} request
      * @param {SettingsClient.RequestOptions} requestOptions - Request-specific configuration.
@@ -34,14 +34,6 @@ export declare class SettingsClient {
      *
      * @example
      *     await client.admin.settings.update({
-     *         branding: {
-     *             appName: "Trophy",
-     *             appUrl: "https://app.example.com",
-     *             brandColor: "#1a2b3c",
-     *             logo: {
-     *                 url: "https://cdn.example.com/logo.png"
-     *             }
-     *         },
      *         experimentation: {
      *             controlRatio: 10,
      *             userActivationWindow: 14
@@ -49,9 +41,6 @@ export declare class SettingsClient {
      *         aggregationPeriod: "weekly",
      *         currency: "USD"
      *     })
-     *
-     * @example
-     *     await client.admin.settings.update()
      */
     update(request?: TrophyApi.admin.UpdateAdminSettingsRequest, requestOptions?: SettingsClient.RequestOptions): core.HttpResponsePromise<TrophyApi.AdminSettings>;
     private __update;
