@@ -10,8 +10,6 @@ export * from "./brandKit/types";
 export * as entitlements from "./entitlements";
 export * from "./entitlements/client/requests";
 export * as environments from "./environments";
-export * as features from "./features";
-export * from "./features/client/requests";
 export * as leaderboards from "./leaderboards";
 export * from "./leaderboards/client/requests";
 export * as metrics from "./metrics";

@@ -3,7 +3,7 @@ import type * as TrophyApi from "../../../../../../index";
  * @example
  *     {
  *         appDescription: "A language learning app for adults.",
- *         neverSay: ["cheat"],
+ *         additionalGuardrails: "Never compare us to other language apps.",
  *         destinations: [{
  *                 url: "https://app.example.com/lessons",
  *                 description: "Every lesson, for messages about learning."
@@ -16,8 +16,12 @@ import type * as TrophyApi from "../../../../../../index";
 export interface UpdateAdminBrandKitRequest {
     /** The name of the app or platform. */
     appName?: string;
-    /** The URL of the app or platform. */
-    appUrl?: string;
+    /** The URL of the app's website. */
+    websiteUrl?: string;
+    /** The app's App Store URL, or `null` to clear it. */
+    appStoreUrl?: string;
+    /** The app's Play Store URL, or `null` to clear it. */
+    playStoreUrl?: string;
     /** What the app is and who uses it, or `null` to clear it. */
     appDescription?: string;
     /** Company logo, or `null` to clear it. */
@@ -31,8 +35,10 @@ export interface UpdateAdminBrandKitRequest {
     voiceExamples?: TrophyApi.AdminVoiceExample[];
     /** Whether agents can use emoji. */
     emoji?: boolean;
-    /** Phrases agents never use, replacing the current ones. */
-    neverSay?: string[];
+    /** Limits on what agents can say, or `null` to clear them. */
+    additionalGuardrails?: string;
+    /** The parts of the app people use, replacing the current ones. */
+    features?: TrophyApi.AdminFeature[];
     /** What user attributes mean, keyed by attribute key, replacing the current ones. */
     userAttributes?: Record<string, string>;
     /** Pages agents can link to, replacing the current ones. */

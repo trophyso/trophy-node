@@ -37,7 +37,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.AdminFeature = void 0;
 const core = __importStar(require("../../core"));
 exports.AdminFeature = core.serialization.object({
-    id: core.serialization.string(),
+    key: core.serialization.string(),
     name: core.serialization.string(),
     description: core.serialization.string(),
     metricIds: core.serialization.list(core.serialization.string()),

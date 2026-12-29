@@ -4,7 +4,7 @@ import type * as serializers from "../index";
 export declare const AdminFeature: core.serialization.ObjectSchema<serializers.AdminFeature.Raw, TrophyApi.AdminFeature>;
 export declare namespace AdminFeature {
     interface Raw {
-        id: string;
+        key: string;
         name: string;
         description: string;
         metricIds: string[];

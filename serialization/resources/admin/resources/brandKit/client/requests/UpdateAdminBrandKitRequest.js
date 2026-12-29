@@ -38,13 +38,16 @@ exports.UpdateAdminBrandKitRequest = void 0;
 const core = __importStar(require("../../../../../../../core"));
 const AdminAsset_1 = require("../../../../../../types/AdminAsset");
 const AdminDestination_1 = require("../../../../../../types/AdminDestination");
+const AdminFeature_1 = require("../../../../../../types/AdminFeature");
 const AdminFontFamily_1 = require("../../../../../../types/AdminFontFamily");
 const AdminVoiceExample_1 = require("../../../../../../types/AdminVoiceExample");
 const UpdateAdminBrandKitRequestAppIcon_1 = require("../../types/UpdateAdminBrandKitRequestAppIcon");
 const UpdateAdminBrandKitRequestLogo_1 = require("../../types/UpdateAdminBrandKitRequestLogo");
 exports.UpdateAdminBrandKitRequest = core.serialization.object({
     appName: core.serialization.string().optional(),
-    appUrl: core.serialization.string().optional(),
+    websiteUrl: core.serialization.string().optional(),
+    appStoreUrl: core.serialization.string().optional(),
+    playStoreUrl: core.serialization.string().optional(),
     appDescription: core.serialization.string().optional(),
     logo: UpdateAdminBrandKitRequestLogo_1.UpdateAdminBrandKitRequestLogo.optional(),
     appIcon: UpdateAdminBrandKitRequestAppIcon_1.UpdateAdminBrandKitRequestAppIcon.optional(),
@@ -52,7 +55,8 @@ exports.UpdateAdminBrandKitRequest = core.serialization.object({
     font: AdminFontFamily_1.AdminFontFamily.optional(),
     voiceExamples: core.serialization.list(AdminVoiceExample_1.AdminVoiceExample).optional(),
     emoji: core.serialization.boolean().optional(),
-    neverSay: core.serialization.list(core.serialization.string()).optional(),
+    additionalGuardrails: core.serialization.string().optional(),
+    features: core.serialization.list(AdminFeature_1.AdminFeature).optional(),
     userAttributes: core.serialization.record(core.serialization.string(), core.serialization.string()).optional(),
     destinations: core.serialization.list(AdminDestination_1.AdminDestination).optional(),
     assets: core.serialization.list(AdminAsset_1.AdminAsset).optional(),

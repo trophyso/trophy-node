@@ -129,7 +129,7 @@ class BrandKitClient {
      * @example
      *     await client.admin.brandKit.update({
      *         appDescription: "A language learning app for adults.",
-     *         neverSay: ["cheat"],
+     *         additionalGuardrails: "Never compare us to other language apps.",
      *         destinations: [{
      *                 url: "https://app.example.com/lessons",
      *                 description: "Every lesson, for messages about learning."

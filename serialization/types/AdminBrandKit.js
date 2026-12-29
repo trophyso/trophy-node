@@ -40,11 +40,14 @@ const AdminAsset_1 = require("./AdminAsset");
 const AdminBrandKitAppIcon_1 = require("./AdminBrandKitAppIcon");
 const AdminBrandKitLogo_1 = require("./AdminBrandKitLogo");
 const AdminDestination_1 = require("./AdminDestination");
+const AdminFeature_1 = require("./AdminFeature");
 const AdminFontFamily_1 = require("./AdminFontFamily");
 const AdminVoiceExample_1 = require("./AdminVoiceExample");
 exports.AdminBrandKit = core.serialization.object({
     appName: core.serialization.string(),
-    appUrl: core.serialization.string(),
+    websiteUrl: core.serialization.string(),
+    appStoreUrl: core.serialization.string().optional(),
+    playStoreUrl: core.serialization.string().optional(),
     appDescription: core.serialization.string().optional(),
     logo: AdminBrandKitLogo_1.AdminBrandKitLogo.optional(),
     appIcon: AdminBrandKitAppIcon_1.AdminBrandKitAppIcon.optional(),
@@ -52,7 +55,8 @@ exports.AdminBrandKit = core.serialization.object({
     font: AdminFontFamily_1.AdminFontFamily,
     voiceExamples: core.serialization.list(AdminVoiceExample_1.AdminVoiceExample),
     emoji: core.serialization.boolean(),
-    neverSay: core.serialization.list(core.serialization.string()),
+    additionalGuardrails: core.serialization.string().optional(),
+    features: core.serialization.list(AdminFeature_1.AdminFeature),
     userAttributes: core.serialization.record(core.serialization.string(), core.serialization.string()),
     destinations: core.serialization.list(AdminDestination_1.AdminDestination),
     assets: core.serialization.list(AdminAsset_1.AdminAsset),

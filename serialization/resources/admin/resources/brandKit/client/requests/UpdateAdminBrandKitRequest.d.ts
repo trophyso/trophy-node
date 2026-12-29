@@ -3,6 +3,7 @@ import * as core from "../../../../../../../core";
 import type * as serializers from "../../../../../../index";
 import { AdminAsset } from "../../../../../../types/AdminAsset";
 import { AdminDestination } from "../../../../../../types/AdminDestination";
+import { AdminFeature } from "../../../../../../types/AdminFeature";
 import { AdminFontFamily } from "../../../../../../types/AdminFontFamily";
 import { AdminVoiceExample } from "../../../../../../types/AdminVoiceExample";
 import { UpdateAdminBrandKitRequestAppIcon } from "../../types/UpdateAdminBrandKitRequestAppIcon";
@@ -11,7 +12,9 @@ export declare const UpdateAdminBrandKitRequest: core.serialization.Schema<seria
 export declare namespace UpdateAdminBrandKitRequest {
     interface Raw {
         appName?: string | null;
-        appUrl?: string | null;
+        websiteUrl?: string | null;
+        appStoreUrl?: string | null;
+        playStoreUrl?: string | null;
         appDescription?: string | null;
         logo?: UpdateAdminBrandKitRequestLogo.Raw | null;
         appIcon?: UpdateAdminBrandKitRequestAppIcon.Raw | null;
@@ -19,7 +22,8 @@ export declare namespace UpdateAdminBrandKitRequest {
         font?: AdminFontFamily.Raw | null;
         voiceExamples?: AdminVoiceExample.Raw[] | null;
         emoji?: boolean | null;
-        neverSay?: string[] | null;
+        additionalGuardrails?: string | null;
+        features?: AdminFeature.Raw[] | null;
         userAttributes?: Record<string, string> | null;
         destinations?: AdminDestination.Raw[] | null;
         assets?: AdminAsset.Raw[] | null;
