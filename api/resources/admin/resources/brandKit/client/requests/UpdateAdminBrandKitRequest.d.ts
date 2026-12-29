@@ -14,9 +14,9 @@ import type * as TrophyApi from "../../../../../../index";
  *     {}
  */
 export interface UpdateAdminBrandKitRequest {
-    /** The name of the app or platform. */
+    /** The name of the app or platform. Send an empty string to clear it. */
     appName?: string;
-    /** The URL of the app's website. */
+    /** The URL of the app's website. Send an empty string to clear it. */
     websiteUrl?: string;
     /** The app's App Store URL, or `null` to clear it. */
     appStoreUrl?: string;
