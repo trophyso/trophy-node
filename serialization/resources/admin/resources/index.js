@@ -36,7 +36,10 @@ var __exportStar = (this && this.__exportStar) || function(m, exports) {
     for (var p in m) if (p !== "default" && !Object.prototype.hasOwnProperty.call(exports, p)) __createBinding(exports, m, p);
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.streaks = exports.settings = exports.points = exports.metrics = void 0;
+exports.streaks = exports.settings = exports.points = exports.metrics = exports.brandKit = void 0;
+exports.brandKit = __importStar(require("./brandKit"));
+__exportStar(require("./brandKit/client/requests"), exports);
+__exportStar(require("./brandKit/types"), exports);
 exports.metrics = __importStar(require("./metrics"));
 __exportStar(require("./metrics/client/requests"), exports);
 __exportStar(require("./metrics/types"), exports);

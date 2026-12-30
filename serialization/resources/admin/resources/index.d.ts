@@ -1,3 +1,6 @@
+export * as brandKit from "./brandKit";
+export * from "./brandKit/client/requests";
+export * from "./brandKit/types";
 export * as metrics from "./metrics";
 export * from "./metrics/client/requests";
 export * from "./metrics/types";

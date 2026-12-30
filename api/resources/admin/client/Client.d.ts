@@ -3,6 +3,7 @@ import { type NormalizedClientOptionsWithAuth } from "../../../../BaseClient";
 import { AchievementsClient } from "../resources/achievements/client/Client";
 import { ApplicationApiKeysClient } from "../resources/applicationApiKeys/client/Client";
 import { AttributesClient } from "../resources/attributes/client/Client";
+import { BrandKitClient } from "../resources/brandKit/client/Client";
 import { EntitlementsClient } from "../resources/entitlements/client/Client";
 import { EnvironmentsClient } from "../resources/environments/client/Client";
 import { LeaderboardsClient } from "../resources/leaderboards/client/Client";
@@ -29,6 +30,7 @@ export declare class AdminClient {
     protected _points: PointsClient | undefined;
     protected _leaderboards: LeaderboardsClient | undefined;
     protected _streaks: StreaksClient | undefined;
+    protected _brandKit: BrandKitClient | undefined;
     protected _settings: SettingsClient | undefined;
     protected _applicationApiKeys: ApplicationApiKeysClient | undefined;
     protected _environments: EnvironmentsClient | undefined;
@@ -44,6 +46,7 @@ export declare class AdminClient {
     get points(): PointsClient;
     get leaderboards(): LeaderboardsClient;
     get streaks(): StreaksClient;
+    get brandKit(): BrandKitClient;
     get settings(): SettingsClient;
     get applicationApiKeys(): ApplicationApiKeysClient;
     get environments(): EnvironmentsClient;

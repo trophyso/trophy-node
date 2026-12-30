@@ -1,6 +1,6 @@
 {
   "name": "@trophyso/node",
-  "version": "1.41.0",
+  "version": "1.42.2",
   "description": "NodeJS SDK for Trophy, the 1:1 customer engagement platform for consumer web and mobile apps",
   "main": "index.js",
   "scripts": {
